@@ -61,6 +61,8 @@ If you have a resource that helped you land a role and belong on this list, feel
 
 [Work at a Startup](https://www.workatastartup.com/) <sub><sup> Apply to top YC startup jobs with a single profile. <sup><sub>
 
+[AI Gig Scout](https://aigigscout.com) <sub><sup>Free listing site for remote AI training and data annotation gigs.</sup></sub>
+
 ## Software
 
 [CSCareers](https://www.cscareers.dev/) <sub><sup> Rising platform for job postings and application tracking functionality. <sup><sub>
